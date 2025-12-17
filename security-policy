@@ -1,0 +1,5 @@
+grant {
+	// 允许所有权限（测试环境）
+	permission java.security.AllPermission;
+};
+
